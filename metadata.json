@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Planner Agent",
+  "description": "An intelligent travel planning assistant powered by Google Gemini that creates personalized, budget-conscious day-wise itineraries across India in Indian Rupees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
